@@ -49,7 +49,6 @@ export async function POST(req: NextRequest) {
         brand: 'echeck',
         isEcheck: true,
         eCheckRoutingNumber: newEcheck.routingNumber,
-        eCheckLast4: newEcheck.accountLast4,
         cardType: 'DEBIT',
         isDefault: false,
       },

@@ -1,0 +1,224 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ─── Existing models (shared with insurance-portal & admin-portal) ─────────────
+
+model Member {
+  id                String           @id @default(cuid())
+  email             String           @unique
+  passwordHash      String
+  firstName         String
+  lastName          String
+  phone             String?
+  dateOfBirth       DateTime?
+  stripeCustomerId  String?          @unique
+  eligibilityStatus Int              @default(0)  // 0=Eligible 1=Pending 2=Suspended 3=Inactive 4=Blocked
+  state             String?
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+
+  policies         Policy[]
+  paymentMethods   PaymentMethod[]
+  autoPaySettings  AutoPaySetting[]
+  billingHistory   BillingHistory[]
+  refreshTokens    RefreshToken[]
+  agentAuditLogs   AgentAuditLog[]
+}
+
+model InsurancePlan {
+  id               String       @id @default(cuid())
+  name             String
+  type             PlanType
+  description      String
+  premium          Float
+  coverageAmount   Float
+  deductible       Float
+  billingCycle     BillingCycle @default(MONTHLY)
+  features         Json
+  isActive         Boolean      @default(true)
+  stripePriceId    String?
+  productCode      String?
+  stateRestriction String?
+  createdAt        DateTime     @default(now())
+  updatedAt        DateTime     @updatedAt
+
+  policies         Policy[]
+}
+
+model Policy {
+  id               String       @id @default(cuid())
+  policyNumber     String       @unique
+  memberId         String
+  planId           String
+  status           PolicyStatus @default(ACTIVE)
+  startDate        DateTime
+  renewalDate      DateTime
+  endDate          DateTime?
+  // EPC-added fields
+  minimumDue       Float        @default(0)
+  currentBalance   Float        @default(0)
+  paymentInTransit Float        @default(0)
+  createdAt        DateTime     @default(now())
+  updatedAt        DateTime     @updatedAt
+
+  member         Member          @relation(fields: [memberId], references: [id], onDelete: Cascade)
+  plan           InsurancePlan   @relation(fields: [planId], references: [id])
+  autoPaySetting AutoPaySetting?
+  billingHistory BillingHistory[]
+}
+
+model PaymentMethod {
+  id                    String    @id @default(cuid())
+  memberId              String
+  stripePaymentMethodId String?   @unique  // nullable for echeck methods
+  last4                 String
+  brand                 String    // e.g. "visa", "mastercard", "echeck"
+  expMonth              Int?
+  expYear               Int?
+  isDefault             Boolean   @default(false)
+  panToken              String?   @unique
+  cardType              CardType  @default(CREDIT)
+  // EPC echeck fields
+  isEcheck              Boolean   @default(false)
+  eCheckRoutingNumber   String?
+  createdAt             DateTime  @default(now())
+
+  member          Member            @relation(fields: [memberId], references: [id], onDelete: Cascade)
+  autoPaySettings AutoPaySetting[]
+  activityLogs    CardActivityLog[]
+}
+
+model CardActivityLog {
+  id              String   @id @default(cuid())
+  paymentMethodId String
+  action          String
+  fromValue       String?
+  toValue         String?
+  performedBy     String
+  note            String?
+  createdAt       DateTime @default(now())
+
+  paymentMethod PaymentMethod @relation(fields: [paymentMethodId], references: [id], onDelete: Cascade)
+}
+
+model AutoPaySetting {
+  id                   String    @id @default(cuid())
+  memberId             String
+  policyId             String    @unique
+  paymentMethodId      String
+  stripeSubscriptionId String?   @unique
+  enabled              Boolean   @default(true)
+  // EPC autopay status fields
+  autopayStatus        String    @default("ENROLLED") // NOT_ENROLLED | PENDING | ENROLLED
+  authorizationToken   String?   @unique
+  authorizedAt         DateTime?
+  billPlanCode         String?   // EAC = autopay credit card, EAH = autopay ACH/echeck
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+
+  member        Member        @relation(fields: [memberId], references: [id], onDelete: Cascade)
+  policy        Policy        @relation(fields: [policyId], references: [id], onDelete: Cascade)
+  paymentMethod PaymentMethod @relation(fields: [paymentMethodId], references: [id])
+}
+
+model BillingHistory {
+  id                    String        @id @default(cuid())
+  memberId              String
+  policyId              String
+  amount                Float
+  status                PaymentStatus
+  description           String?
+  stripePaymentIntentId String?       @unique
+  stripeInvoiceId       String?       @unique
+  paidAt                DateTime?
+  // EPC fields
+  inTransit             Boolean       @default(false)
+  agentId               String?
+  createdAt             DateTime      @default(now())
+
+  member Member @relation(fields: [memberId], references: [id], onDelete: Cascade)
+  policy Policy @relation(fields: [policyId], references: [id], onDelete: Cascade)
+}
+
+model RefreshToken {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  memberId  String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  member Member @relation(fields: [memberId], references: [id], onDelete: Cascade)
+}
+
+// ─── New EPC-specific models ────────────────────────────────────────────────────
+
+model Agent {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  firstName    String
+  lastName     String
+  role         String   @default("agent") // agent | admin
+  market       String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  auditLogs AgentAuditLog[]
+}
+
+model AgentAuditLog {
+  id          String   @id @default(cuid())
+  agentId     String
+  memberId    String?
+  policyId    String?
+  action      String   // PAYMENT_PROCESSED | AUTOPAY_SETUP | AUTOPAY_CHANGED | AUTH_SENT | AUTOPAY_ENROLLED
+  amount      Float?
+  methodLast4 String?
+  notes       String?
+  createdAt   DateTime @default(now())
+
+  agent  Agent   @relation(fields: [agentId], references: [id])
+  member Member? @relation(fields: [memberId], references: [id])
+}
+
+// ─── Enums ──────────────────────────────────────────────────────────────────────
+
+enum PlanType {
+  HEALTH
+  AUTO
+  LIFE
+  HOME
+}
+
+enum BillingCycle {
+  MONTHLY
+  QUARTERLY
+  ANNUAL
+}
+
+enum PolicyStatus {
+  ACTIVE
+  EXPIRED
+  CANCELLED
+  PENDING
+}
+
+enum PaymentStatus {
+  SUCCEEDED
+  FAILED
+  PENDING
+  REFUNDED
+}
+
+enum CardType {
+  CREDIT
+  DEBIT
+  PREPAID
+}

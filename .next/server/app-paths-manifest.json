@@ -1,0 +1,7 @@
+{
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/search/page": "app/search/page.js",
+  "/api/members/route": "app/api/members/route.js",
+  "/api/members/[id]/route": "app/api/members/[id]/route.js",
+  "/(epc)/[memberId]/page": "app/(epc)/[memberId]/page.js"
+}

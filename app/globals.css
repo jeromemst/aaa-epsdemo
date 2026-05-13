@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --epc-blue: #1a5ea8;
+  --epc-blue-dark: #154d8e;
+  --epc-blue-light: #e8f0fb;
+}

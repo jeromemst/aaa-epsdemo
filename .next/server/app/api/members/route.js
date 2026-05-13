@@ -1,0 +1,136 @@
+"use strict";
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+(() => {
+var exports = {};
+exports.id = "app/api/members/route";
+exports.ids = ["app/api/members/route"];
+exports.modules = {
+
+/***/ "@prisma/client":
+/*!*********************************!*\
+  !*** external "@prisma/client" ***!
+  \*********************************/
+/***/ ((module) => {
+
+module.exports = require("@prisma/client");
+
+/***/ }),
+
+/***/ "next/dist/compiled/next-server/app-page.runtime.dev.js":
+/*!*************************************************************************!*\
+  !*** external "next/dist/compiled/next-server/app-page.runtime.dev.js" ***!
+  \*************************************************************************/
+/***/ ((module) => {
+
+module.exports = require("next/dist/compiled/next-server/app-page.runtime.dev.js");
+
+/***/ }),
+
+/***/ "next/dist/compiled/next-server/app-route.runtime.dev.js":
+/*!**************************************************************************!*\
+  !*** external "next/dist/compiled/next-server/app-route.runtime.dev.js" ***!
+  \**************************************************************************/
+/***/ ((module) => {
+
+module.exports = require("next/dist/compiled/next-server/app-route.runtime.dev.js");
+
+/***/ }),
+
+/***/ "buffer":
+/*!*************************!*\
+  !*** external "buffer" ***!
+  \*************************/
+/***/ ((module) => {
+
+module.exports = require("buffer");
+
+/***/ }),
+
+/***/ "crypto":
+/*!*************************!*\
+  !*** external "crypto" ***!
+  \*************************/
+/***/ ((module) => {
+
+module.exports = require("crypto");
+
+/***/ }),
+
+/***/ "stream":
+/*!*************************!*\
+  !*** external "stream" ***!
+  \*************************/
+/***/ ((module) => {
+
+module.exports = require("stream");
+
+/***/ }),
+
+/***/ "util":
+/*!***********************!*\
+  !*** external "util" ***!
+  \***********************/
+/***/ ((module) => {
+
+module.exports = require("util");
+
+/***/ }),
+
+/***/ "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Fapi%2Fmembers%2Froute&page=%2Fapi%2Fmembers%2Froute&appPaths=&pagePath=private-next-app-dir%2Fapi%2Fmembers%2Froute.ts&appDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc%2Fapp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D!":
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Fapi%2Fmembers%2Froute&page=%2Fapi%2Fmembers%2Froute&appPaths=&pagePath=private-next-app-dir%2Fapi%2Fmembers%2Froute.ts&appDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc%2Fapp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D! ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   originalPathname: () => (/* binding */ originalPathname),\n/* harmony export */   patchFetch: () => (/* binding */ patchFetch),\n/* harmony export */   requestAsyncStorage: () => (/* binding */ requestAsyncStorage),\n/* harmony export */   routeModule: () => (/* binding */ routeModule),\n/* harmony export */   serverHooks: () => (/* binding */ serverHooks),\n/* harmony export */   staticGenerationAsyncStorage: () => (/* binding */ staticGenerationAsyncStorage)\n/* harmony export */ });\n/* harmony import */ var next_dist_server_future_route_modules_app_route_module_compiled__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! next/dist/server/future/route-modules/app-route/module.compiled */ \"(rsc)/./node_modules/next/dist/server/future/route-modules/app-route/module.compiled.js\");\n/* harmony import */ var next_dist_server_future_route_modules_app_route_module_compiled__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(next_dist_server_future_route_modules_app_route_module_compiled__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var next_dist_server_future_route_kind__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! next/dist/server/future/route-kind */ \"(rsc)/./node_modules/next/dist/server/future/route-kind.js\");\n/* harmony import */ var next_dist_server_lib_patch_fetch__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! next/dist/server/lib/patch-fetch */ \"(rsc)/./node_modules/next/dist/server/lib/patch-fetch.js\");\n/* harmony import */ var next_dist_server_lib_patch_fetch__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(next_dist_server_lib_patch_fetch__WEBPACK_IMPORTED_MODULE_2__);\n/* harmony import */ var _Users_jerome_Documents_Projects_aaa_demo_member_epc_app_api_members_route_ts__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./app/api/members/route.ts */ \"(rsc)/./app/api/members/route.ts\");\n\n\n\n\n// We inject the nextConfigOutput here so that we can use them in the route\n// module.\nconst nextConfigOutput = \"\"\nconst routeModule = new next_dist_server_future_route_modules_app_route_module_compiled__WEBPACK_IMPORTED_MODULE_0__.AppRouteRouteModule({\n    definition: {\n        kind: next_dist_server_future_route_kind__WEBPACK_IMPORTED_MODULE_1__.RouteKind.APP_ROUTE,\n        page: \"/api/members/route\",\n        pathname: \"/api/members\",\n        filename: \"route\",\n        bundlePath: \"app/api/members/route\"\n    },\n    resolvedPagePath: \"/Users/jerome/Documents/Projects/aaa-demo/member/epc/app/api/members/route.ts\",\n    nextConfigOutput,\n    userland: _Users_jerome_Documents_Projects_aaa_demo_member_epc_app_api_members_route_ts__WEBPACK_IMPORTED_MODULE_3__\n});\n// Pull out the exports that we need to expose from the module. This should\n// be eliminated when we've moved the other routes to the new format. These\n// are used to hook into the route.\nconst { requestAsyncStorage, staticGenerationAsyncStorage, serverHooks } = routeModule;\nconst originalPathname = \"/api/members/route\";\nfunction patchFetch() {\n    return (0,next_dist_server_lib_patch_fetch__WEBPACK_IMPORTED_MODULE_2__.patchFetch)({\n        serverHooks,\n        staticGenerationAsyncStorage\n    });\n}\n\n\n//# sourceMappingURL=app-route.js.map//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKHJzYykvLi9ub2RlX21vZHVsZXMvbmV4dC9kaXN0L2J1aWxkL3dlYnBhY2svbG9hZGVycy9uZXh0LWFwcC1sb2FkZXIuanM/bmFtZT1hcHAlMkZhcGklMkZtZW1iZXJzJTJGcm91dGUmcGFnZT0lMkZhcGklMkZtZW1iZXJzJTJGcm91dGUmYXBwUGF0aHM9JnBhZ2VQYXRoPXByaXZhdGUtbmV4dC1hcHAtZGlyJTJGYXBpJTJGbWVtYmVycyUyRnJvdXRlLnRzJmFwcERpcj0lMkZVc2VycyUyRmplcm9tZSUyRkRvY3VtZW50cyUyRlByb2plY3RzJTJGYWFhLWRlbW8lMkZtZW1iZXIlMkZlcGMlMkZhcHAmcGFnZUV4dGVuc2lvbnM9dHN4JnBhZ2VFeHRlbnNpb25zPXRzJnBhZ2VFeHRlbnNpb25zPWpzeCZwYWdlRXh0ZW5zaW9ucz1qcyZyb290RGlyPSUyRlVzZXJzJTJGamVyb21lJTJGRG9jdW1lbnRzJTJGUHJvamVjdHMlMkZhYWEtZGVtbyUyRm1lbWJlciUyRmVwYyZpc0Rldj10cnVlJnRzY29uZmlnUGF0aD10c2NvbmZpZy5qc29uJmJhc2VQYXRoPSZhc3NldFByZWZpeD0mbmV4dENvbmZpZ091dHB1dD0mcHJlZmVycmVkUmVnaW9uPSZtaWRkbGV3YXJlQ29uZmlnPWUzMCUzRCEiLCJtYXBwaW5ncyI6Ijs7Ozs7Ozs7Ozs7Ozs7O0FBQXNHO0FBQ3ZDO0FBQ2M7QUFDNkI7QUFDMUc7QUFDQTtBQUNBO0FBQ0Esd0JBQXdCLGdIQUFtQjtBQUMzQztBQUNBLGNBQWMseUVBQVM7QUFDdkI7QUFDQTtBQUNBO0FBQ0E7QUFDQSxLQUFLO0FBQ0w7QUFDQTtBQUNBLFlBQVk7QUFDWixDQUFDO0FBQ0Q7QUFDQTtBQUNBO0FBQ0EsUUFBUSxpRUFBaUU7QUFDekU7QUFDQTtBQUNBLFdBQVcsNEVBQVc7QUFDdEI7QUFDQTtBQUNBLEtBQUs7QUFDTDtBQUN1SDs7QUFFdkgiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly9lcGMvPzA5MzMiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHsgQXBwUm91dGVSb3V0ZU1vZHVsZSB9IGZyb20gXCJuZXh0L2Rpc3Qvc2VydmVyL2Z1dHVyZS9yb3V0ZS1tb2R1bGVzL2FwcC1yb3V0ZS9tb2R1bGUuY29tcGlsZWRcIjtcbmltcG9ydCB7IFJvdXRlS2luZCB9IGZyb20gXCJuZXh0L2Rpc3Qvc2VydmVyL2Z1dHVyZS9yb3V0ZS1raW5kXCI7XG5pbXBvcnQgeyBwYXRjaEZldGNoIGFzIF9wYXRjaEZldGNoIH0gZnJvbSBcIm5leHQvZGlzdC9zZXJ2ZXIvbGliL3BhdGNoLWZldGNoXCI7XG5pbXBvcnQgKiBhcyB1c2VybGFuZCBmcm9tIFwiL1VzZXJzL2plcm9tZS9Eb2N1bWVudHMvUHJvamVjdHMvYWFhLWRlbW8vbWVtYmVyL2VwYy9hcHAvYXBpL21lbWJlcnMvcm91dGUudHNcIjtcbi8vIFdlIGluamVjdCB0aGUgbmV4dENvbmZpZ091dHB1dCBoZXJlIHNvIHRoYXQgd2UgY2FuIHVzZSB0aGVtIGluIHRoZSByb3V0ZVxuLy8gbW9kdWxlLlxuY29uc3QgbmV4dENvbmZpZ091dHB1dCA9IFwiXCJcbmNvbnN0IHJvdXRlTW9kdWxlID0gbmV3IEFwcFJvdXRlUm91dGVNb2R1bGUoe1xuICAgIGRlZmluaXRpb246IHtcbiAgICAgICAga2luZDogUm91dGVLaW5kLkFQUF9ST1VURSxcbiAgICAgICAgcGFnZTogXCIvYXBpL21lbWJlcnMvcm91dGVcIixcbiAgICAgICAgcGF0aG5hbWU6IFwiL2FwaS9tZW1iZXJzXCIsXG4gICAgICAgIGZpbGVuYW1lOiBcInJvdXRlXCIsXG4gICAgICAgIGJ1bmRsZVBhdGg6IFwiYXBwL2FwaS9tZW1iZXJzL3JvdXRlXCJcbiAgICB9LFxuICAgIHJlc29sdmVkUGFnZVBhdGg6IFwiL1VzZXJzL2plcm9tZS9Eb2N1bWVudHMvUHJvamVjdHMvYWFhLWRlbW8vbWVtYmVyL2VwYy9hcHAvYXBpL21lbWJlcnMvcm91dGUudHNcIixcbiAgICBuZXh0Q29uZmlnT3V0cHV0LFxuICAgIHVzZXJsYW5kXG59KTtcbi8vIFB1bGwgb3V0IHRoZSBleHBvcnRzIHRoYXQgd2UgbmVlZCB0byBleHBvc2UgZnJvbSB0aGUgbW9kdWxlLiBUaGlzIHNob3VsZFxuLy8gYmUgZWxpbWluYXRlZCB3aGVuIHdlJ3ZlIG1vdmVkIHRoZSBvdGhlciByb3V0ZXMgdG8gdGhlIG5ldyBmb3JtYXQuIFRoZXNlXG4vLyBhcmUgdXNlZCB0byBob29rIGludG8gdGhlIHJvdXRlLlxuY29uc3QgeyByZXF1ZXN0QXN5bmNTdG9yYWdlLCBzdGF0aWNHZW5lcmF0aW9uQXN5bmNTdG9yYWdlLCBzZXJ2ZXJIb29rcyB9ID0gcm91dGVNb2R1bGU7XG5jb25zdCBvcmlnaW5hbFBhdGhuYW1lID0gXCIvYXBpL21lbWJlcnMvcm91dGVcIjtcbmZ1bmN0aW9uIHBhdGNoRmV0Y2goKSB7XG4gICAgcmV0dXJuIF9wYXRjaEZldGNoKHtcbiAgICAgICAgc2VydmVySG9va3MsXG4gICAgICAgIHN0YXRpY0dlbmVyYXRpb25Bc3luY1N0b3JhZ2VcbiAgICB9KTtcbn1cbmV4cG9ydCB7IHJvdXRlTW9kdWxlLCByZXF1ZXN0QXN5bmNTdG9yYWdlLCBzdGF0aWNHZW5lcmF0aW9uQXN5bmNTdG9yYWdlLCBzZXJ2ZXJIb29rcywgb3JpZ2luYWxQYXRobmFtZSwgcGF0Y2hGZXRjaCwgIH07XG5cbi8vIyBzb3VyY2VNYXBwaW5nVVJMPWFwcC1yb3V0ZS5qcy5tYXAiXSwibmFtZXMiOltdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///(rsc)/./node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Fapi%2Fmembers%2Froute&page=%2Fapi%2Fmembers%2Froute&appPaths=&pagePath=private-next-app-dir%2Fapi%2Fmembers%2Froute.ts&appDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc%2Fapp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D!\n");
+
+/***/ }),
+
+/***/ "(rsc)/./app/api/members/route.ts":
+/*!**********************************!*\
+  !*** ./app/api/members/route.ts ***!
+  \**********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   GET: () => (/* binding */ GET)\n/* harmony export */ });\n/* harmony import */ var next_server__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! next/server */ \"(rsc)/./node_modules/next/dist/api/server.js\");\n/* harmony import */ var _lib_prisma__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @/lib/prisma */ \"(rsc)/./lib/prisma.ts\");\n/* harmony import */ var _lib_auth__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @/lib/auth */ \"(rsc)/./lib/auth.ts\");\n\n\n\n// GET /api/members?search=... — search members by name or email\nasync function GET(req) {\n    const agent = (0,_lib_auth__WEBPACK_IMPORTED_MODULE_2__.agentAuthMiddleware)(req);\n    if (!agent) return (0,_lib_auth__WEBPACK_IMPORTED_MODULE_2__.unauthorized)();\n    const { searchParams } = new URL(req.url);\n    const search = searchParams.get(\"search\")?.trim() ?? \"\";\n    if (!search || search.length < 2) return next_server__WEBPACK_IMPORTED_MODULE_0__.NextResponse.json({\n        members: []\n    });\n    const members = await _lib_prisma__WEBPACK_IMPORTED_MODULE_1__.prisma.member.findMany({\n        where: {\n            OR: [\n                {\n                    email: {\n                        contains: search,\n                        mode: \"insensitive\"\n                    }\n                },\n                {\n                    firstName: {\n                        contains: search,\n                        mode: \"insensitive\"\n                    }\n                },\n                {\n                    lastName: {\n                        contains: search,\n                        mode: \"insensitive\"\n                    }\n                },\n                {\n                    policies: {\n                        some: {\n                            policyNumber: {\n                                contains: search,\n                                mode: \"insensitive\"\n                            }\n                        }\n                    }\n                }\n            ]\n        },\n        select: {\n            id: true,\n            firstName: true,\n            lastName: true,\n            email: true,\n            phone: true,\n            state: true,\n            eligibilityStatus: true,\n            _count: {\n                select: {\n                    policies: true\n                }\n            }\n        },\n        take: 10,\n        orderBy: {\n            lastName: \"asc\"\n        }\n    });\n    return next_server__WEBPACK_IMPORTED_MODULE_0__.NextResponse.json({\n        members\n    });\n}\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKHJzYykvLi9hcHAvYXBpL21lbWJlcnMvcm91dGUudHMiLCJtYXBwaW5ncyI6Ijs7Ozs7OztBQUF1RDtBQUNsQjtBQUN5QjtBQUU5RCxnRUFBZ0U7QUFDekQsZUFBZUksSUFBSUMsR0FBZ0I7SUFDeEMsTUFBTUMsUUFBUUosOERBQW1CQSxDQUFDRztJQUNsQyxJQUFJLENBQUNDLE9BQU8sT0FBT0gsdURBQVlBO0lBRS9CLE1BQU0sRUFBRUksWUFBWSxFQUFFLEdBQUcsSUFBSUMsSUFBSUgsSUFBSUksR0FBRztJQUN4QyxNQUFNQyxTQUFTSCxhQUFhSSxHQUFHLENBQUMsV0FBV0MsVUFBVTtJQUVyRCxJQUFJLENBQUNGLFVBQVVBLE9BQU9HLE1BQU0sR0FBRyxHQUM3QixPQUFPYixxREFBWUEsQ0FBQ2MsSUFBSSxDQUFDO1FBQUVDLFNBQVMsRUFBRTtJQUFDO0lBRXpDLE1BQU1BLFVBQVUsTUFBTWQsK0NBQU1BLENBQUNlLE1BQU0sQ0FBQ0MsUUFBUSxDQUFDO1FBQzNDQyxPQUFPO1lBQ0xDLElBQUk7Z0JBQ0Y7b0JBQUVDLE9BQU87d0JBQUVDLFVBQVVYO3dCQUFRWSxNQUFNO29CQUFjO2dCQUFFO2dCQUNuRDtvQkFBRUMsV0FBVzt3QkFBRUYsVUFBVVg7d0JBQVFZLE1BQU07b0JBQWM7Z0JBQUU7Z0JBQ3ZEO29CQUFFRSxVQUFVO3dCQUFFSCxVQUFVWDt3QkFBUVksTUFBTTtvQkFBYztnQkFBRTtnQkFDdEQ7b0JBQUVHLFVBQVU7d0JBQUVDLE1BQU07NEJBQUVDLGNBQWM7Z0NBQUVOLFVBQVVYO2dDQUFRWSxNQUFNOzRCQUFjO3dCQUFFO29CQUFFO2dCQUFFO2FBQ25GO1FBQ0g7UUFDQU0sUUFBUTtZQUNOQyxJQUFJO1lBQ0pOLFdBQVc7WUFDWEMsVUFBVTtZQUNWSixPQUFPO1lBQ1BVLE9BQU87WUFDUEMsT0FBTztZQUNQQyxtQkFBbUI7WUFDbkJDLFFBQVE7Z0JBQUVMLFFBQVE7b0JBQUVILFVBQVU7Z0JBQUs7WUFBRTtRQUN2QztRQUNBUyxNQUFNO1FBQ05DLFNBQVM7WUFBRVgsVUFBVTtRQUFNO0lBQzdCO0lBRUEsT0FBT3hCLHFEQUFZQSxDQUFDYyxJQUFJLENBQUM7UUFBRUM7SUFBUTtBQUNyQyIsInNvdXJjZXMiOlsid2VicGFjazovL2VwYy8uL2FwcC9hcGkvbWVtYmVycy9yb3V0ZS50cz80M2E4Il0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IE5leHRSZXF1ZXN0LCBOZXh0UmVzcG9uc2UgfSBmcm9tICduZXh0L3NlcnZlcidcbmltcG9ydCB7IHByaXNtYSB9IGZyb20gJ0AvbGliL3ByaXNtYSdcbmltcG9ydCB7IGFnZW50QXV0aE1pZGRsZXdhcmUsIHVuYXV0aG9yaXplZCB9IGZyb20gJ0AvbGliL2F1dGgnXG5cbi8vIEdFVCAvYXBpL21lbWJlcnM/c2VhcmNoPS4uLiDigJQgc2VhcmNoIG1lbWJlcnMgYnkgbmFtZSBvciBlbWFpbFxuZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIEdFVChyZXE6IE5leHRSZXF1ZXN0KSB7XG4gIGNvbnN0IGFnZW50ID0gYWdlbnRBdXRoTWlkZGxld2FyZShyZXEpXG4gIGlmICghYWdlbnQpIHJldHVybiB1bmF1dGhvcml6ZWQoKVxuXG4gIGNvbnN0IHsgc2VhcmNoUGFyYW1zIH0gPSBuZXcgVVJMKHJlcS51cmwpXG4gIGNvbnN0IHNlYXJjaCA9IHNlYXJjaFBhcmFtcy5nZXQoJ3NlYXJjaCcpPy50cmltKCkgPz8gJydcblxuICBpZiAoIXNlYXJjaCB8fCBzZWFyY2gubGVuZ3RoIDwgMilcbiAgICByZXR1cm4gTmV4dFJlc3BvbnNlLmpzb24oeyBtZW1iZXJzOiBbXSB9KVxuXG4gIGNvbnN0IG1lbWJlcnMgPSBhd2FpdCBwcmlzbWEubWVtYmVyLmZpbmRNYW55KHtcbiAgICB3aGVyZToge1xuICAgICAgT1I6IFtcbiAgICAgICAgeyBlbWFpbDogeyBjb250YWluczogc2VhcmNoLCBtb2RlOiAnaW5zZW5zaXRpdmUnIH0gfSxcbiAgICAgICAgeyBmaXJzdE5hbWU6IHsgY29udGFpbnM6IHNlYXJjaCwgbW9kZTogJ2luc2Vuc2l0aXZlJyB9IH0sXG4gICAgICAgIHsgbGFzdE5hbWU6IHsgY29udGFpbnM6IHNlYXJjaCwgbW9kZTogJ2luc2Vuc2l0aXZlJyB9IH0sXG4gICAgICAgIHsgcG9saWNpZXM6IHsgc29tZTogeyBwb2xpY3lOdW1iZXI6IHsgY29udGFpbnM6IHNlYXJjaCwgbW9kZTogJ2luc2Vuc2l0aXZlJyB9IH0gfSB9LFxuICAgICAgXSxcbiAgICB9LFxuICAgIHNlbGVjdDoge1xuICAgICAgaWQ6IHRydWUsXG4gICAgICBmaXJzdE5hbWU6IHRydWUsXG4gICAgICBsYXN0TmFtZTogdHJ1ZSxcbiAgICAgIGVtYWlsOiB0cnVlLFxuICAgICAgcGhvbmU6IHRydWUsXG4gICAgICBzdGF0ZTogdHJ1ZSxcbiAgICAgIGVsaWdpYmlsaXR5U3RhdHVzOiB0cnVlLFxuICAgICAgX2NvdW50OiB7IHNlbGVjdDogeyBwb2xpY2llczogdHJ1ZSB9IH0sXG4gICAgfSxcbiAgICB0YWtlOiAxMCxcbiAgICBvcmRlckJ5OiB7IGxhc3ROYW1lOiAnYXNjJyB9LFxuICB9KVxuXG4gIHJldHVybiBOZXh0UmVzcG9uc2UuanNvbih7IG1lbWJlcnMgfSlcbn1cbiJdLCJuYW1lcyI6WyJOZXh0UmVzcG9uc2UiLCJwcmlzbWEiLCJhZ2VudEF1dGhNaWRkbGV3YXJlIiwidW5hdXRob3JpemVkIiwiR0VUIiwicmVxIiwiYWdlbnQiLCJzZWFyY2hQYXJhbXMiLCJVUkwiLCJ1cmwiLCJzZWFyY2giLCJnZXQiLCJ0cmltIiwibGVuZ3RoIiwianNvbiIsIm1lbWJlcnMiLCJtZW1iZXIiLCJmaW5kTWFueSIsIndoZXJlIiwiT1IiLCJlbWFpbCIsImNvbnRhaW5zIiwibW9kZSIsImZpcnN0TmFtZSIsImxhc3ROYW1lIiwicG9saWNpZXMiLCJzb21lIiwicG9saWN5TnVtYmVyIiwic2VsZWN0IiwiaWQiLCJwaG9uZSIsInN0YXRlIiwiZWxpZ2liaWxpdHlTdGF0dXMiLCJfY291bnQiLCJ0YWtlIiwib3JkZXJCeSJdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///(rsc)/./app/api/members/route.ts\n");
+
+/***/ }),
+
+/***/ "(rsc)/./lib/auth.ts":
+/*!*********************!*\
+  !*** ./lib/auth.ts ***!
+  \*********************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   agentAuthMiddleware: () => (/* binding */ agentAuthMiddleware),\n/* harmony export */   signAgentToken: () => (/* binding */ signAgentToken),\n/* harmony export */   unauthorized: () => (/* binding */ unauthorized),\n/* harmony export */   verifyAgentToken: () => (/* binding */ verifyAgentToken)\n/* harmony export */ });\n/* harmony import */ var jsonwebtoken__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jsonwebtoken */ \"(rsc)/./node_modules/jsonwebtoken/index.js\");\n/* harmony import */ var jsonwebtoken__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(jsonwebtoken__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var next_server__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! next/server */ \"(rsc)/./node_modules/next/dist/api/server.js\");\n\n\nconst SECRET = process.env.JWT_SECRET;\nconst EXPIRES = \"8h\";\nfunction signAgentToken(agent) {\n    return jsonwebtoken__WEBPACK_IMPORTED_MODULE_0___default().sign(agent, SECRET, {\n        expiresIn: EXPIRES\n    });\n}\nfunction verifyAgentToken(token) {\n    return jsonwebtoken__WEBPACK_IMPORTED_MODULE_0___default().verify(token, SECRET);\n}\nfunction agentAuthMiddleware(req) {\n    try {\n        const header = req.headers.get(\"authorization\") || \"\";\n        if (!header.startsWith(\"Bearer \")) return null;\n        return verifyAgentToken(header.slice(7));\n    } catch  {\n        return null;\n    }\n}\nfunction unauthorized(msg = \"Unauthorized\") {\n    return next_server__WEBPACK_IMPORTED_MODULE_1__.NextResponse.json({\n        error: msg\n    }, {\n        status: 401\n    });\n}\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKHJzYykvLi9saWIvYXV0aC50cyIsIm1hcHBpbmdzIjoiOzs7Ozs7Ozs7O0FBQThCO0FBQ3lCO0FBRXZELE1BQU1FLFNBQVNDLFFBQVFDLEdBQUcsQ0FBQ0MsVUFBVTtBQUNyQyxNQUFNQyxVQUFVO0FBYVQsU0FBU0MsZUFBZUMsS0FBMkM7SUFDeEUsT0FBT1Isd0RBQVEsQ0FBQ1EsT0FBT04sUUFBUTtRQUFFUSxXQUFXSjtJQUFRO0FBQ3REO0FBRU8sU0FBU0ssaUJBQWlCQyxLQUFhO0lBQzVDLE9BQU9aLDBEQUFVLENBQUNZLE9BQU9WO0FBQzNCO0FBRU8sU0FBU1ksb0JBQW9CQyxHQUFnQjtJQUNsRCxJQUFJO1FBQ0YsTUFBTUMsU0FBU0QsSUFBSUUsT0FBTyxDQUFDQyxHQUFHLENBQUMsb0JBQW9CO1FBQ25ELElBQUksQ0FBQ0YsT0FBT0csVUFBVSxDQUFDLFlBQVksT0FBTztRQUMxQyxPQUFPUixpQkFBaUJLLE9BQU9JLEtBQUssQ0FBQztJQUN2QyxFQUFFLE9BQU07UUFDTixPQUFPO0lBQ1Q7QUFDRjtBQUVPLFNBQVNDLGFBQWFDLE1BQU0sY0FBYztJQUMvQyxPQUFPckIscURBQVlBLENBQUNzQixJQUFJLENBQUM7UUFBRUMsT0FBT0Y7SUFBSSxHQUFHO1FBQUVHLFFBQVE7SUFBSTtBQUN6RCIsInNvdXJjZXMiOlsid2VicGFjazovL2VwYy8uL2xpYi9hdXRoLnRzP2JmN2UiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IGp3dCBmcm9tICdqc29ud2VidG9rZW4nXG5pbXBvcnQgeyBOZXh0UmVxdWVzdCwgTmV4dFJlc3BvbnNlIH0gZnJvbSAnbmV4dC9zZXJ2ZXInXG5cbmNvbnN0IFNFQ1JFVCA9IHByb2Nlc3MuZW52LkpXVF9TRUNSRVQhXG5jb25zdCBFWFBJUkVTID0gJzhoJ1xuXG5leHBvcnQgaW50ZXJmYWNlIEFnZW50Snd0UGF5bG9hZCB7XG4gIHN1Yjogc3RyaW5nICAgLy8gYWdlbnQgaWRcbiAgZW1haWw6IHN0cmluZ1xuICBmaXJzdE5hbWU6IHN0cmluZ1xuICBsYXN0TmFtZTogc3RyaW5nXG4gIHJvbGU6IHN0cmluZ1xuICBtYXJrZXQ/OiBzdHJpbmdcbiAgaWF0PzogbnVtYmVyXG4gIGV4cD86IG51bWJlclxufVxuXG5leHBvcnQgZnVuY3Rpb24gc2lnbkFnZW50VG9rZW4oYWdlbnQ6IE9taXQ8QWdlbnRKd3RQYXlsb2FkLCAnaWF0JyB8ICdleHAnPik6IHN0cmluZyB7XG4gIHJldHVybiBqd3Quc2lnbihhZ2VudCwgU0VDUkVULCB7IGV4cGlyZXNJbjogRVhQSVJFUyB9KVxufVxuXG5leHBvcnQgZnVuY3Rpb24gdmVyaWZ5QWdlbnRUb2tlbih0b2tlbjogc3RyaW5nKTogQWdlbnRKd3RQYXlsb2FkIHtcbiAgcmV0dXJuIGp3dC52ZXJpZnkodG9rZW4sIFNFQ1JFVCkgYXMgQWdlbnRKd3RQYXlsb2FkXG59XG5cbmV4cG9ydCBmdW5jdGlvbiBhZ2VudEF1dGhNaWRkbGV3YXJlKHJlcTogTmV4dFJlcXVlc3QpOiBBZ2VudEp3dFBheWxvYWQgfCBudWxsIHtcbiAgdHJ5IHtcbiAgICBjb25zdCBoZWFkZXIgPSByZXEuaGVhZGVycy5nZXQoJ2F1dGhvcml6YXRpb24nKSB8fCAnJ1xuICAgIGlmICghaGVhZGVyLnN0YXJ0c1dpdGgoJ0JlYXJlciAnKSkgcmV0dXJuIG51bGxcbiAgICByZXR1cm4gdmVyaWZ5QWdlbnRUb2tlbihoZWFkZXIuc2xpY2UoNykpXG4gIH0gY2F0Y2gge1xuICAgIHJldHVybiBudWxsXG4gIH1cbn1cblxuZXhwb3J0IGZ1bmN0aW9uIHVuYXV0aG9yaXplZChtc2cgPSAnVW5hdXRob3JpemVkJykge1xuICByZXR1cm4gTmV4dFJlc3BvbnNlLmpzb24oeyBlcnJvcjogbXNnIH0sIHsgc3RhdHVzOiA0MDEgfSlcbn1cbiJdLCJuYW1lcyI6WyJqd3QiLCJOZXh0UmVzcG9uc2UiLCJTRUNSRVQiLCJwcm9jZXNzIiwiZW52IiwiSldUX1NFQ1JFVCIsIkVYUElSRVMiLCJzaWduQWdlbnRUb2tlbiIsImFnZW50Iiwic2lnbiIsImV4cGlyZXNJbiIsInZlcmlmeUFnZW50VG9rZW4iLCJ0b2tlbiIsInZlcmlmeSIsImFnZW50QXV0aE1pZGRsZXdhcmUiLCJyZXEiLCJoZWFkZXIiLCJoZWFkZXJzIiwiZ2V0Iiwic3RhcnRzV2l0aCIsInNsaWNlIiwidW5hdXRob3JpemVkIiwibXNnIiwianNvbiIsImVycm9yIiwic3RhdHVzIl0sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///(rsc)/./lib/auth.ts\n");
+
+/***/ }),
+
+/***/ "(rsc)/./lib/prisma.ts":
+/*!***********************!*\
+  !*** ./lib/prisma.ts ***!
+  \***********************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   prisma: () => (/* binding */ prisma)\n/* harmony export */ });\n/* harmony import */ var _prisma_client__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @prisma/client */ \"@prisma/client\");\n/* harmony import */ var _prisma_client__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_prisma_client__WEBPACK_IMPORTED_MODULE_0__);\n\nconst globalForPrisma = globalThis;\nconst prisma = globalForPrisma.prisma ?? new _prisma_client__WEBPACK_IMPORTED_MODULE_0__.PrismaClient({\n    log:  true ? [\n        \"error\",\n        \"warn\"\n    ] : 0\n});\nif (true) globalForPrisma.prisma = prisma;\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKHJzYykvLi9saWIvcHJpc21hLnRzIiwibWFwcGluZ3MiOiI7Ozs7OztBQUE2QztBQUU3QyxNQUFNQyxrQkFBa0JDO0FBRWpCLE1BQU1DLFNBQ1hGLGdCQUFnQkUsTUFBTSxJQUN0QixJQUFJSCx3REFBWUEsQ0FBQztJQUNmSSxLQUFLQyxLQUF5QixHQUFnQjtRQUFDO1FBQVM7S0FBTyxHQUFHLENBQVM7QUFDN0UsR0FBRTtBQUVKLElBQUlBLElBQXlCLEVBQWNKLGdCQUFnQkUsTUFBTSxHQUFHQSIsInNvdXJjZXMiOlsid2VicGFjazovL2VwYy8uL2xpYi9wcmlzbWEudHM/OTgyMiJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBQcmlzbWFDbGllbnQgfSBmcm9tICdAcHJpc21hL2NsaWVudCdcblxuY29uc3QgZ2xvYmFsRm9yUHJpc21hID0gZ2xvYmFsVGhpcyBhcyB1bmtub3duIGFzIHsgcHJpc21hOiBQcmlzbWFDbGllbnQgfCB1bmRlZmluZWQgfVxuXG5leHBvcnQgY29uc3QgcHJpc21hID1cbiAgZ2xvYmFsRm9yUHJpc21hLnByaXNtYSA/P1xuICBuZXcgUHJpc21hQ2xpZW50KHtcbiAgICBsb2c6IHByb2Nlc3MuZW52Lk5PREVfRU5WID09PSAnZGV2ZWxvcG1lbnQnID8gWydlcnJvcicsICd3YXJuJ10gOiBbJ2Vycm9yJ10sXG4gIH0pXG5cbmlmIChwcm9jZXNzLmVudi5OT0RFX0VOViAhPT0gJ3Byb2R1Y3Rpb24nKSBnbG9iYWxGb3JQcmlzbWEucHJpc21hID0gcHJpc21hXG4iXSwibmFtZXMiOlsiUHJpc21hQ2xpZW50IiwiZ2xvYmFsRm9yUHJpc21hIiwiZ2xvYmFsVGhpcyIsInByaXNtYSIsImxvZyIsInByb2Nlc3MiXSwic291cmNlUm9vdCI6IiJ9\n//# sourceURL=webpack-internal:///(rsc)/./lib/prisma.ts\n");
+
+/***/ })
+
+};
+;
+
+// load runtime
+var __webpack_require__ = require("../../../webpack-runtime.js");
+__webpack_require__.C(exports);
+var __webpack_exec__ = (moduleId) => (__webpack_require__(__webpack_require__.s = moduleId))
+var __webpack_exports__ = __webpack_require__.X(0, ["vendor-chunks/next","vendor-chunks/semver","vendor-chunks/jsonwebtoken","vendor-chunks/lodash.includes","vendor-chunks/jws","vendor-chunks/lodash.once","vendor-chunks/jwa","vendor-chunks/lodash.isinteger","vendor-chunks/ecdsa-sig-formatter","vendor-chunks/lodash.isplainobject","vendor-chunks/ms","vendor-chunks/lodash.isstring","vendor-chunks/lodash.isnumber","vendor-chunks/lodash.isboolean","vendor-chunks/safe-buffer","vendor-chunks/buffer-equal-constant-time"], () => (__webpack_exec__("(rsc)/./node_modules/next/dist/build/webpack/loaders/next-app-loader.js?name=app%2Fapi%2Fmembers%2Froute&page=%2Fapi%2Fmembers%2Froute&appPaths=&pagePath=private-next-app-dir%2Fapi%2Fmembers%2Froute.ts&appDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc%2Fapp&pageExtensions=tsx&pageExtensions=ts&pageExtensions=jsx&pageExtensions=js&rootDir=%2FUsers%2Fjerome%2FDocuments%2FProjects%2Faaa-demo%2Fmember%2Fepc&isDev=true&tsconfigPath=tsconfig.json&basePath=&assetPrefix=&nextConfigOutput=&preferredRegion=&middlewareConfig=e30%3D!")));
+module.exports = __webpack_exports__;
+
+})();
